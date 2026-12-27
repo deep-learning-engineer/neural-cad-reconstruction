@@ -81,6 +81,6 @@ See the [`LICENSE`](LICENSE) file for the full text.
 
 **Ganzha Eduard**
 - Institution: Far Eastern Federal University (FEFU), Institute of Mathematics and Computer Technologies (IMCT)
-- Thesis topic: *Создание 3D моделей по чертежам*
+- Thesis topic: *Создание 3D-CAD моделей по чертежам с помощью нейронных сетей*
 - Contact: edik.ganzha.05@gmail.com 
 
